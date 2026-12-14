@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>To Do List</h1>
+
+    <form id="task-form" class="task-form">
+      <input
+        id="task-input"
+        type="text"
+        placeholder="Write a new task..."
+        autocomplete="off"
+      >
+      <button type="submit" aria-label="Add task">+</button>
+    </form>
+
+    <p id="empty-message" class="empty-message">No Tasks To Show</p>
+    <ul id="task-list" class="task-list"></ul>
+
+    <section class="task-summary">
+      <span>Tasks <strong id="tasks-count">0</strong></span>
+      <span>Completed <strong id="completed-count">0</strong></span>
+    </section>
+  </main>
+
+ 
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="main.js"></script>
+</body>
+</html>
